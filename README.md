@@ -1,4 +1,4 @@
-Battery Tracker
+## Battery Tracker
 
 Battery Tracker is a Windows 11 tray app that shows the battery levels of connected Bluetooth peripherals and supported 2.4 GHz devices. Pin a mouse, keyboard, headset, or speaker beside the clock to see its charge at a glance. The device icon identifies what it is, the colored dot shows its battery level, and hovering reveals the exact percentage and device name.
 
